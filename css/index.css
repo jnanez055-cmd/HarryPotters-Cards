@@ -1,0 +1,40 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+    border-radius: 8px;
+    height: auto;
+}
+
+.grid {
+    display: grid;
+    gap: 20px;
+    background-color: black;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    padding: 20px;
+
+}
+
+.potter-card {
+    padding: 20px;
+    border: 2px solid #34ef05;
+    border-radius: 8px;
+    text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+
+}
+
+.texto {
+    padding: 16px;
+    color: white;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    
+}
